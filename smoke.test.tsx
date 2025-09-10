@@ -1,0 +1,1 @@
+import { render, screen } from '@testing-library/react'; import { describe, it, expect } from 'vitest'; import Page from '../app/page'; describe('Page',()=>{ it('renders hello',()=>{ render(<Page/>); expect(screen.getByText(/Vilarino Law/i)).toBeInTheDocument(); }); });

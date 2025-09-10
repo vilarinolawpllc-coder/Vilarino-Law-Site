@@ -1,0 +1,1 @@
+export default function Page() { return <div>Hello Vilarino Law</div>; }

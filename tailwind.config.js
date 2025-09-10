@@ -1,0 +1,1 @@
+module.exports = { darkMode: 'class', content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './lib/**/*.{ts,tsx}'], theme: { extend: { colors: { brand: { primary: '#0B3D91', accent: '#C7A24C' } }, boxShadow: { soft: '0 10px 30px rgba(0,0,0,.08)' } } }, plugins: [] };

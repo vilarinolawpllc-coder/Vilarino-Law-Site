@@ -1,0 +1,1 @@
+export const FIRM = { name: 'Vilarino Law, PLLC', tagline: 'Business & Real Estate Legal Services', phone: '(305) 546-3311', phoneHref: '+13055463311', email: 'vilarinolawpllc@gmail.com', site: 'www.vilarinolawfl.com', address: 'Miami, Florida', logoText: 'V', colors: { primary: '#0B3D91', accent: '#C7A24C' } };
